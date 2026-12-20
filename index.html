@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Champion Auto | Retailer &amp; Wholesaler of All Two-Wheeler Spare Parts</title>
+  <meta name="description" content="Champion Auto — Trusted retailer and wholesaler of genuine and OEM two-wheeler spare parts in Chhapi, North Gujarat. Stocking Bajaj, TVS, Hero, Honda, Suzuki &amp; Yamaha parts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Sticky Glassmorphism Navbar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Champion Auto Home">
+        <svg class="brand-mark" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M29 4H12L3 23L8 42H26L28.5 34H14.5L11.5 23L17.5 12H26.5L29 4Z" fill="#FFFFFF"/>
+          <path d="M45 4H36L21 42H30L33.5 32.5H45.5L47 42H56L48 4H45ZM36 25.5L41.5 11.5L44.5 25.5H36Z" fill="#E5202E"/>
+          <path d="M3 45H57L59 42.5H5L3 45Z" fill="#E5202E" opacity="0.85"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__main">CHAMPION</span>
+          <span class="brand-wordmark__sub">AUTO</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-nav-link>Home</a>
+        <a href="products.html" class="nav-link" data-nav-link>Products</a>
+        <a href="brands.html" class="nav-link" data-nav-link>Brands</a>
+        <a href="about.html" class="nav-link" data-nav-link>About</a>
+        <a href="contact.html" class="nav-link" data-nav-link>Contact</a>
+      </nav>
+
+      <a href="https://wa.me/919967677262?text=Hello%20Champion%20Auto%2C%20I%20would%20like%20to%20inquire%20about%20two-wheeler%20spare%20parts." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm nav-cta-desktop">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.22-1.63a11.9 11.9 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.96 0-3.19-1.24-6.19-3.49-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.69.97.99-3.6-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.83-9.93 9.83zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__links">
+      <a href="index.html" class="mobile-drawer__link" data-nav-link>Home <span>→</span></a>
+      <a href="products.html" class="mobile-drawer__link" data-nav-link>Products <span>→</span></a>
+      <a href="brands.html" class="mobile-drawer__link" data-nav-link>Brands <span>→</span></a>
+      <a href="about.html" class="mobile-drawer__link" data-nav-link>About <span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link" data-nav-link>Contact <span>→</span></a>
+    </div>
+    <div class="mobile-drawer__actions">
+      <a href="https://wa.me/919967677262?text=Hello%20Champion%20Auto%2C%20I%20would%20like%20to%20inquire%20about%20two-wheeler%20spare%20parts." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">Chat on WhatsApp</a>
+      <a href="tel:+919967677262" class="btn btn-outline btn-block">Call +91 99676 77262</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="assets/images/hero-banner.jpg" alt="Precision two-wheeler brake rotor, piston, chain sprocket and LED headlight">
+      </div>
+      <div class="hero__glow"></div>
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            <span>Chhapi Highway • North Gujarat</span>
+          </div>
+          <h1 class="hero__title">
+            Precision <span class="text-red">Two-Wheeler</span> Spare Parts. Ready Stock.
+          </h1>
+          <p class="hero__desc">
+            Retailer &amp; Wholesaler of All Two-Wheeler Spare Parts. Genuine &amp; OEM-grade components for Bajaj, TVS, Hero, Honda, Suzuki, and Yamaha — trusted by riders, garages, and dealers.
+          </p>
+          <div class="hero__ctas">
+            <a href="products.html" class="btn btn-primary btn-lg">
+              <span>Browse Spare Parts</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/919967677262?text=Hello%20Champion%20Auto%2C%20I%20am%20interested%20in%20a%20Bulk%20%2F%20Wholesale%20spare%20parts%20order.%20Please%20share%20your%20rate%20list." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.22-1.63a11.9 11.9 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.96 0-3.19-1.24-6.19-3.49-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.69.97.99-3.6-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.83-9.93 9.83zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+              <span>Bulk / Wholesale Inquiry</span>
+            </a>
+          </div>
+          <div class="hero__trust">
+            <span class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+              Genuine &amp; OEM Quality
+            </span>
+            <span class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+              Garage &amp; Dealer Margins
+            </span>
+            <span class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+              Opp. Ekta Hotel, Chhapi
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip (2x2 mobile, 4x1 desktop) -->
+    <section class="stats-strip">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value">6<span>+</span></div>
+            <div class="stat-label">Major Brands</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">500<span>+</span></div>
+            <div class="stat-label">Ready Parts</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">R<span>&amp;</span>W</div>
+            <div class="stat-label">Retail &amp; Wholesale</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">24<span>h</span></div>
+            <div class="stat-label">Same-Day Dispatch</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 6-Brand Strip -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Brands We Deal In</span>
+            <h2 class="section-title" style="margin-top:8px;">Shop Parts by Brand</h2>
+          </div>
+          <a href="brands.html" class="btn btn-outline btn-sm">View Model Coverage →</a>
+        </div>
+
+        <div class="brand-strip">
+          <a href="products.html?brand=Bajaj" class="brand-pill">
+            <span class="brand-pill__name">Bajaj</span>
+            <span class="brand-pill__sub">Pulsar • Platina →</span>
+          </a>
+          <a href="products.html?brand=TVS" class="brand-pill">
+            <span class="brand-pill__name">TVS</span>
+            <span class="brand-pill__sub">Apache • Jupiter →</span>
+          </a>
+          <a href="products.html?brand=Hero" class="brand-pill">
+            <span class="brand-pill__name">Hero</span>
+            <span class="brand-pill__sub">Splendor • HF →</span>
+          </a>
+          <a href="products.html?brand=Honda" class="brand-pill">
+            <span class="brand-pill__name">Honda</span>
+            <span class="brand-pill__sub">Activa • Shine →</span>
+          </a>
+          <a href="products.html?brand=Suzuki" class="brand-pill">
+            <span class="brand-pill__name">Suzuki</span>
+            <span class="brand-pill__sub">Access • Gixxer →</span>
+          </a>
+          <a href="products.html?brand=Yamaha" class="brand-pill">
+            <span class="brand-pill__name">Yamaha</span>
+            <span class="brand-pill__sub">FZ • R15 • MT →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories Grid -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Spare Parts Categories</span>
+            <h2 class="section-title" style="margin-top:8px;">Everything Your Two-Wheeler Needs</h2>
+            <p class="section-subtitle" style="margin-top:8px;">Browse high-demand service consumables, engine overhaul kits, body panels, and performance drivetrain spares.</p>
+          </div>
+          <a href="products.html" class="btn btn-primary btn-sm">Open Full Catalog →</a>
+        </div>
+
+        <div class="categories-grid">
+          <a href="products.html?category=Engine%20%26%20Clutch" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-engine.jpg" alt="Engine and Clutch spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Engine &amp; Clutch</h3>
+                <p class="category-card__desc">Piston kits, cylinder blocks &amp; clutch plates</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="products.html?category=Brakes%20%26%20Suspension" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-brakes.jpg" alt="Brakes and Suspension spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Brakes &amp; Suspension</h3>
+                <p class="category-card__desc">Disc rotors, ceramic pads &amp; rear shockers</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="products.html?category=Electrical%20%26%20Lighting" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-electrical.jpg" alt="Electrical and Lighting spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Electrical &amp; Lighting</h3>
+                <p class="category-card__desc">LED headlights, RR units &amp; ignition coils</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="products.html?category=Body%20%26%20Fairing" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-body.jpg" alt="Body and Fairing spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Body &amp; Fairing</h3>
+                <p class="category-card__desc">Fairing panels, mudguards &amp; mirrors</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="products.html?category=Filters%20%26%20Oils" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-filters.jpg" alt="Filters and Oils spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Filters &amp; Oils</h3>
+                <p class="category-card__desc">Air filters, oil cartridges &amp; 4T oils</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="products.html?category=Chains%20%26%20Sprockets" class="card card-interactive category-card">
+            <div class="category-card__media">
+              <img src="assets/images/cat-chains.jpg" alt="Chains and Sprockets spare parts" loading="lazy">
+            </div>
+            <div class="category-card__body">
+              <div>
+                <h3 class="category-card__title">Chains &amp; Sprockets</h3>
+                <p class="category-card__desc">O-ring chains &amp; CNC sprocket kits</p>
+              </div>
+              <span class="category-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us (4 Cards) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Why Champion Auto</span>
+          <h2 class="section-title">Built for Riders, Mechanics &amp; Dealers</h2>
+          <p class="section-subtitle">Reliable multi-brand inventory right on Chhapi Highway, backed by honest pricing and rapid counter support.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="card feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="feature-card__title">100% Genuine &amp; OEM</h3>
+            <p class="feature-card__desc">Verified, durable spare parts engineered to exact factory tolerances for worry-free fitment.</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <h3 class="feature-card__title">Best Wholesale Margins</h3>
+            <p class="feature-card__desc">Competitive bulk slab rates tailored for North Gujarat garages, workshops, and sub-dealers.</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+            </div>
+            <h3 class="feature-card__title">Multi-Brand Ready Stock</h3>
+            <p class="feature-card__desc">500+ fast-moving parts across Bajaj, TVS, Hero, Honda, Suzuki, and Yamaha under one roof.</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3 class="feature-card__title">Fast Pickup &amp; Dispatch</h3>
+            <p class="feature-card__desc">Quick highway access opposite Ekta Hotel, Chhapi — with same-day dispatch for urgent orders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Quick Wholesale CTA Banner -->
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="eyebrow" style="margin-bottom:10px;">Quick Wholesale Desk</span>
+            <h2 class="cta-banner__title">Need Bulk Spare Parts or a Custom Rate Card?</h2>
+            <p class="cta-banner__desc">Send your part list or bike model requirements directly to our Chhapi Highway counter. Fast quotes for retail customers, mechanics, and wholesale dealers.</p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">Contact &amp; Wholesale Desk</a>
+            <a href="tel:+919967677262" class="btn btn-outline btn-lg">+91 99676 77262</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <svg class="brand-mark" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M29 4H12L3 23L8 42H26L28.5 34H14.5L11.5 23L17.5 12H26.5L29 4Z" fill="#FFFFFF"/>
+              <path d="M45 4H36L21 42H30L33.5 32.5H45.5L47 42H56L48 4H45ZM36 25.5L41.5 11.5L44.5 25.5H36Z" fill="#E5202E"/>
+              <path d="M3 45H57L59 42.5H5L3 45Z" fill="#E5202E" opacity="0.85"/>
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-wordmark__main">CHAMPION</span>
+              <span class="brand-wordmark__sub">AUTO</span>
+            </span>
+          </a>
+          <p style="font-size:0.9rem;color:#9CA3AF;max-width:300px;">Retailer &amp; Wholesaler of All Two-Wheeler Spare Parts. Serving riders, garages, and dealers across Chhapi and North Gujarat.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Spare Parts Catalog</a></li>
+            <li><a href="brands.html">Brands We Deal In</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact &amp; Wholesale</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Top Brands</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?brand=Bajaj">Bajaj Parts</a></li>
+            <li><a href="products.html?brand=TVS">TVS Parts</a></li>
+            <li><a href="products.html?brand=Hero">Hero Parts</a></li>
+            <li><a href="products.html?brand=Honda">Honda Parts</a></li>
+            <li><a href="products.html?brand=Suzuki">Suzuki Parts</a></li>
+            <li><a href="products.html?brand=Yamaha">Yamaha Parts</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Visit &amp; Contact</h3>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Shop No. 14, The Business Point Complex, Opp. Ekta Hotel, Chhapi Highway, N. Gujarat - 385210</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <div><a href="tel:+919967677262">+91 99676 77262</a></div>
+              <div><a href="tel:+919510058659">+91 95100 58659</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Champion Auto, Chhapi. All rights reserved.</span>
+        <span>Bajaj • TVS • Hero • Honda • Suzuki • Yamaha</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919967677262?text=Hello%20Champion%20Auto%2C%20I%20would%20like%20to%20inquire%20about%20two-wheeler%20spare%20parts." target="_blank" rel="noopener noreferrer" class="fab-whatsapp" aria-label="Inquire on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.22-1.63a11.9 11.9 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.96 0-3.19-1.24-6.19-3.49-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.69.97.99-3.6-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.83-9.93 9.83zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="fab-whatsapp__label">WhatsApp</span>
+  </a>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
