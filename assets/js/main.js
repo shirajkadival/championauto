@@ -555,64 +555,131 @@
     if (crumbName) crumbName.textContent = product.name;
 
     const waHref = buildWhatsAppUrl(buildProductInquiryMessage(product));
+    const fitCheckMsg = [
+      'Hello Champion Auto,',
+      'Can you please confirm fitment for this part on my bike?',
+      '',
+      'Part: ' + product.name,
+      'SKU: ' + product.sku,
+      'Brand: ' + product.brand
+    ].join('\n');
+    const fitCheckHref = buildWhatsAppUrl(fitCheckMsg);
+
     const specsRows = Object.keys(product.specs || {}).map(function (key) {
-      return '<div class="spec-row"><span class="spec-row__key">' + escapeHtml(key) + '</span><span class="spec-row__val">' + escapeHtml(product.specs[key]) + '</span></div>';
+      return (
+        '<div class="spec-row">' +
+          '<span class="spec-row__key">' + escapeHtml(key) + '</span>' +
+          '<span class="spec-row__val">' + escapeHtml(product.specs[key]) + '</span>' +
+        '</div>'
+      );
     }).join('');
 
     const compatChips = product.compatibility.map(function (m) {
-      return '<span class="model-chip">' + escapeHtml(m) + '</span>';
+      return '<span class="compat-chip">' + escapeHtml(m) + '</span>';
     }).join('');
+
+    const modelCountLabel = product.compatibility.length + (product.compatibility.length === 1 ? ' Model' : ' Models');
+    const storeHours = CONFIG.hours || 'Mon – Sat: 9:00 AM – 8:30 PM';
+    const phoneDisplay = CONFIG.phone1Display || '+91 99676 77262';
 
     container.innerHTML =
       '<div class="detail-layout">' +
         '<div class="detail-media-card">' +
-          '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.name + ' - ' + product.brand) + '">' +
+          '<div class="detail-media-frame">' +
+            '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.name + ' - ' + product.brand) + '">' +
+          '</div>' +
           '<div class="detail-media-strip">' +
-            '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>OEM Spec Fitment</span>' +
-            '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Retail & Wholesale</span>' +
-            '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Same-Day Dispatch</span>' +
-          '</div>' +
-        '</div>' +
-        '<div class="detail-info">' +
-          '<div class="detail-badges">' +
-            '<a href="products.html?brand=' + encodeURIComponent(product.brand) + '" class="badge badge-brand">' + escapeHtml(product.brand) + '</a>' +
-            '<a href="products.html?category=' + encodeURIComponent(product.category) + '" class="badge badge-wholesale">' + escapeHtml(product.category) + '</a>' +
-            '<span class="badge ' + getBadgeClass(product.availability) + '">' + escapeHtml(product.availability) + '</span>' +
-          '</div>' +
-          '<h1 class="detail-title">' + escapeHtml(product.name) + '</h1>' +
-          '<div class="detail-sku-row">' +
-            '<span>SKU: <code>' + escapeHtml(product.sku) + '</code></span>' +
-            '<span class="text-green" style="font-weight:600;">● ' + escapeHtml(product.stockStatus) + '</span>' +
-          '</div>' +
-          '<p style="color:#C7CDD6;font-size:0.98rem;">' + escapeHtml(product.description) + '</p>' +
-          '<div class="detail-price-box">' +
-            '<div>' +
-              '<div class="detail-price-box__note">Estimated Price Range (Retail)</div>' +
-              '<div class="detail-price-box__value">' + formatINR(product.priceMin) + ' – ' + formatINR(product.priceMax) + '</div>' +
+            '<div class="detail-trust-item">' +
+              '<span class="detail-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>' +
+              '<span>OEM Spec Fitment</span>' +
             '</div>' +
-            '<span class="badge badge-new">Wholesale Margin Available</span>' +
-          '</div>' +
-          '<div class="detail-wholesale-note">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>' +
-            '<div><strong>Wholesale Note:</strong> ' + escapeHtml(product.wholesaleNote) + '</div>' +
-          '</div>' +
-          '<div class="detail-ctas">' +
-            '<a href="' + waHref + '" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">' +
-              getWhatsAppIcon() + '<span>Order on WhatsApp</span>' +
-            '</a>' +
-            '<a href="tel:+' + CONFIG.phone1Raw + '" class="btn btn-primary btn-lg">' +
-              getPhoneIcon() + '<span>Call Store Now</span>' +
-            '</a>' +
-          '</div>' +
-          '<div class="detail-section-box">' +
-            '<h3>Vehicle Compatibility</h3>' +
-            '<div class="brand-models">' + compatChips + '</div>' +
-          '</div>' +
-          '<div class="detail-section-box">' +
-            '<h3>Part Specifications</h3>' +
-            '<div class="spec-list">' + specsRows + '</div>' +
+            '<div class="detail-trust-item">' +
+              '<span class="detail-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>' +
+              '<span>Retail &amp; Wholesale</span>' +
+            '</div>' +
+            '<div class="detail-trust-item">' +
+              '<span class="detail-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>' +
+              '<span>Same-Day Dispatch</span>' +
+            '</div>' +
           '</div>' +
         '</div>' +
+
+        '<div class="detail-info">' +
+          '<div class="detail-header">' +
+            '<div class="detail-badges">' +
+              '<a href="products.html?brand=' + encodeURIComponent(product.brand) + '" class="badge badge-brand">' + escapeHtml(product.brand) + '</a>' +
+              '<a href="products.html?category=' + encodeURIComponent(product.category) + '" class="badge badge-wholesale">' + escapeHtml(product.category) + '</a>' +
+              '<span class="badge ' + getBadgeClass(product.availability) + '">' + escapeHtml(product.availability) + '</span>' +
+            '</div>' +
+            '<h1 class="detail-title">' + escapeHtml(product.name) + '</h1>' +
+            '<div class="detail-sku-row">' +
+              '<span class="detail-sku-tag">SKU: <code>' + escapeHtml(product.sku) + '</code></span>' +
+              '<span class="product-card__stock"><span class="stock-dot" aria-hidden="true"></span>' + escapeHtml(product.stockStatus) + '</span>' +
+            '</div>' +
+          '</div>' +
+
+          '<p class="detail-description">' + escapeHtml(product.description) + '</p>' +
+
+          '<div class="detail-purchase-card">' +
+            '<div class="detail-price-box">' +
+              '<div class="detail-price-box__meta">' +
+                '<div class="detail-price-box__note">Estimated Retail Price Range</div>' +
+                '<div class="detail-price-box__value">' + formatINR(product.priceMin) + ' – ' + formatINR(product.priceMax) + '</div>' +
+              '</div>' +
+              '<span class="badge badge-new">Wholesale Margin</span>' +
+            '</div>' +
+
+            '<div class="detail-wholesale-note">' +
+              '<span class="detail-wholesale-icon" aria-hidden="true">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>' +
+              '</span>' +
+              '<p><strong>Wholesale Note:</strong> ' + escapeHtml(product.wholesaleNote) + '</p>' +
+            '</div>' +
+
+            '<div class="detail-ctas">' +
+              '<a href="' + waHref + '" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg detail-cta-wa">' +
+                getWhatsAppIcon() + '<span>Order on WhatsApp</span>' +
+              '</a>' +
+              '<a href="tel:+' + CONFIG.phone1Raw + '" class="btn detail-cta-call btn-lg">' +
+                getPhoneIcon() + '<span>Call Store</span>' +
+              '</a>' +
+            '</div>' +
+
+            '<div class="detail-support-meta">' +
+              '<span>Direct desk: <strong>' + escapeHtml(phoneDisplay) + '</strong></span>' +
+              '<span class="detail-support-dot" aria-hidden="true">•</span>' +
+              '<span>' + escapeHtml(storeHours) + '</span>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="detail-details-grid">' +
+        '<section class="detail-section-box" aria-labelledby="specsHeading">' +
+          '<div class="detail-section-head">' +
+            '<div class="detail-section-title">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h8"/></svg>' +
+              '<h2 id="specsHeading">Part Specifications</h2>' +
+            '</div>' +
+            '<span class="detail-section-meta">' + escapeHtml(product.sku) + '</span>' +
+          '</div>' +
+          '<div class="spec-list">' + specsRows + '</div>' +
+        '</section>' +
+
+        '<section class="detail-section-box" aria-labelledby="compatHeading">' +
+          '<div class="detail-section-head">' +
+            '<div class="detail-section-title">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/></svg>' +
+              '<h2 id="compatHeading">Vehicle Compatibility</h2>' +
+            '</div>' +
+            '<span class="detail-section-meta">' + escapeHtml(modelCountLabel) + '</span>' +
+          '</div>' +
+          '<div class="compat-grid">' + compatChips + '</div>' +
+          '<div class="compat-help">' +
+            '<span>Not sure if this fits your model or variant?</span>' +
+            '<a href="' + fitCheckHref + '" target="_blank" rel="noopener noreferrer">Confirm on WhatsApp ' + getArrowIcon() + '</a>' +
+          '</div>' +
+        '</section>' +
       '</div>';
 
     // Related parts (same brand or same category, excluding current)
